@@ -34,5 +34,5 @@ def plot_stock_return_distribution(stock_code: str, start_date: str, end_date: s
 if __name__ == "__main__":
     say_hello()
     # 示例：统计000001在2023年1月1日至2023年12月31日的涨跌幅分布
-    plot_stock_return_distribution("000001", "20230101", "20231231")
+    plot_stock_return_distribution("600410", "20250801", "20250811")
     pass
